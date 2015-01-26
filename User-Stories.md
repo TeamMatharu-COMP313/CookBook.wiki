@@ -16,6 +16,11 @@
 
 >>**Description:** In main page user should see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. User should also see a logo.  when user click any of the above then user should be pointed to the respective activity.
 
+>>**Task -** 
+>>1. Designing UI
+
+>>2. Add 4 buttons and Redirecting to next activity
+
 >>**Related/Depend/Blocked:** N/A
 
 >>**Test:**  User should be able to see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. When  user clicks to any button then should point to respective screen.
@@ -26,6 +31,11 @@
 >>**User Story:**  In this page user should see list of all courses like Appetizers and Snacks, Drinks, Main Dishes etc.
 
 >>**Description:** When user hits “Courses” button then user should see lists of all courses.
+
+>>**Task -** 
+>>1. Designing UI
+
+>>2. Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
@@ -38,6 +48,11 @@
 
 >>**Description:** When user hits “Meals” button then user should see lists of all meals.
 
+>>**Task -** 
+>>1. Designing UI
+
+>>2. Add all require buttons and Redirecting to next activity
+
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
 >>**Test:**   User should be able to see all buttons of Meals and when  user clicks to any button then should point to respective screen.
@@ -48,6 +63,12 @@
 >>**User Story:**  In this page user should see list of all Main Ingredients like pasta, meat, fruits and vegetables, seafood recipes.
 
 >>**Description:** When user hits “Main Ingredients” button then user should see lists of all content in “Main Ingredients”.
+
+>>**Task -** 
+>>1. Designing UI
+
+
+>>2. Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
@@ -60,6 +81,12 @@
 
 >>**Description:** When user hits “Occasions and Cooking Styles” button then user should see lists of all Occasions and Cooking Styles.
 
+>>**Task -** 
+>>1. Designing UI
+
+
+>>2. Add all require buttons and Redirecting to next activity
+
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
 >>**Test:**   User should be able to see all buttons of Occasions and Cooking Styles and when user clicks to any button then should point to respective screen.
@@ -70,6 +97,10 @@
 >>**User Story:**  In this page user should see list of all Appetizers and Snacks By Recipe Type.
 
 >>**Description:** When user hits “Appetizers and Snacks” button then user should see lists of all Appetizers and Snacks By Recipe Types.
+
+>>**Task -** 
+>>1. Designing UI
+
 
 >>**Related/Depend/Blocked:** Depends on User Story 2
 
