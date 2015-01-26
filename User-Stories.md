@@ -17,9 +17,9 @@
 >>**Description:** In main page user should see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. User should also see a logo.  when user click any of the above then user should be pointed to the respective activity.
 
 >>**Task -** 
->>1. Designing UI
+>>> Designing UI
 
->>2. Add 4 buttons and Redirecting to next activity
+>>> Add 4 buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** N/A
 
@@ -33,9 +33,9 @@
 >>**Description:** When user hits “Courses” button then user should see lists of all courses.
 
 >>**Task -** 
->>1. Designing UI
+>> Designing UI
 
->>2. Add all require buttons and Redirecting to next activity
+>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
@@ -49,9 +49,9 @@
 >>**Description:** When user hits “Meals” button then user should see lists of all meals.
 
 >>**Task -** 
->>1. Designing UI
+>> Designing UI
 
->>2. Add all require buttons and Redirecting to next activity
+>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
@@ -65,10 +65,10 @@
 >>**Description:** When user hits “Main Ingredients” button then user should see lists of all content in “Main Ingredients”.
 
 >>**Task -** 
->>1. Designing UI
+>> Designing UI
 
 
->>2. Add all require buttons and Redirecting to next activity
+>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
