@@ -43,7 +43,7 @@
 
 >>**Test:**   User should be able to see all buttons of Courses and when  user clicks to any button then should point to respective screen.
 
->>**Estimate:** 1 Point
+>>**Estimate:** 2 Point
 
 ### User Story 3–  Meals
 >>**User Story:**  In this page user should see list of all meals like breakfast, lunch and dinner recipes.
