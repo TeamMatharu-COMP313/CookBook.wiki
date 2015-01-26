@@ -21,6 +21,8 @@
 
 >>> Add 4 buttons and Redirecting to next activity
 
+>>> Open a confirmation dialog(Are you sure you want  to quit app?) when user hits back button from main page.
+
 >>**Related/Depend/Blocked:** N/A
 
 >>**Test:**  User should be able to see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. When  user clicks to any button then should point to respective screen.
@@ -118,6 +120,8 @@
 
 >>> Add Collecting Data
 
+>>>Add Courses button and redirecting to app courses page
+
 >>**Related/Depend/Blocked:** Depends on User Story 6
 
 >>**Test:**   User should be able to see only one selected item of snacks with details.
@@ -149,6 +153,8 @@
 >>> User should see the selected name in case there is nothing selected.
 
 >>> Add Collecting Data
+
+>>>Add Courses button and redirecting to app courses page
 
  >>**Related/Depend/Blocked:** Depends on User Story 8
 
@@ -182,6 +188,8 @@
 
 >>> Add Collecting Data
 
+>>>Add Courses button and redirecting to app courses page
+
  >>**Related/Depend/Blocked:** Depends on User Story 10
 
 >>**Test:**   User should be able to see only one selected item of Desserts with details.
@@ -213,6 +221,8 @@
 >>> User should see the selected name in case there is nothing selected.
 
 >>> Add Collecting Data.
+
+>>>Add Courses button and redirecting to app courses page
 
 >>**Related/Depend/Blocked:** Depends on User Story 12
 
@@ -247,6 +257,8 @@
 
 >>> Add Collecting Data
 
+>>>Add meals button and redirecting  to app meals page
+
 >>**Related/Depend/Blocked:** Depends on User Story 14
 
 >>**Test:**   User should be able to see only one selected item of lunch Recipes with details.
@@ -279,6 +291,8 @@
 
 >>> Add Collecting Data
 
+>>>Add meals button and redirecting  to app meals page
+
 >>**Related/Depend/Blocked:** Depends on User Story 16
 
 >>**Test:**   User should be able to see only one selected item of dinner Recipes with details.
@@ -309,6 +323,8 @@
 >>> User should see the selected name in case there is nothing selected.
 
 >>> Add Collecting Data
+
+>>> Add Main Ingredients button and redirecting  to app Main Ingredients page
 
 >>**Related/Depend/Blocked:** Depends on User Story 18
 
@@ -342,6 +358,8 @@
 
 >>> Add Collecting Data
 
+>>> Add Main Ingredients button and redirecting  to app Main Ingredients page
+
 >>**Related/Depend/Blocked:** Depends on User Story 20
 
 >>**Test:**   User should be able to see only one selected item of fruits and vegetables with details.
@@ -373,6 +391,8 @@
 >>> User should see the selected name in case there is nothing selected.
 
 >>> Add Collecting Data
+
+>>> Add home button and redirecting  to app home page
 
 >>**Related/Depend/Blocked:** Depends on User Story 22
 
