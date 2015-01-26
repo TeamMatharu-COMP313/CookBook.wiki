@@ -33,9 +33,9 @@
 >>**Description:** When user hits “Courses” button then user should see lists of all courses.
 
 >>**Task -** 
->> Designing UI
+>>> Designing UI
 
->> Add all require buttons and Redirecting to next activity
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
@@ -49,9 +49,9 @@
 >>**Description:** When user hits “Meals” button then user should see lists of all meals.
 
 >>**Task -** 
->> Designing UI
+>>> Designing UI
 
->> Add all require buttons and Redirecting to next activity
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
@@ -65,10 +65,10 @@
 >>**Description:** When user hits “Main Ingredients” button then user should see lists of all content in “Main Ingredients”.
 
 >>**Task -** 
->> Designing UI
+>>> Designing UI
 
 
->> Add all require buttons and Redirecting to next activity
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
@@ -82,10 +82,9 @@
 >>**Description:** When user hits “Occasions and Cooking Styles” button then user should see lists of all Occasions and Cooking Styles.
 
 >>**Task -** 
->>1. Designing UI
+>>> Designing UI
 
-
->>2. Add all require buttons and Redirecting to next activity
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
@@ -99,8 +98,9 @@
 >>**Description:** When user hits “Appetizers and Snacks” button then user should see lists of all Appetizers and Snacks By Recipe Types.
 
 >>**Task -** 
->>1. Designing UI
+>>> Designing UI
 
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 2
 
@@ -114,7 +114,9 @@
 >>**Description:** User should see Spinner, When user hits “One of Appetizers and Snacks” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
 >>**Task -** 
->>1.	User should see the selected name in case there is nothing selected.
+>>> User should see the selected name in case there is nothing selected.
+
+>>> Add Collecting Data
 
 >>**Related/Depend/Blocked:** Depends on User Story 6
 
@@ -127,6 +129,11 @@
 
 >>**Description:** When user hits “Bread Recipes” button then user should see lists of all Bread Recipes by Recipe Types.
 
+>>**Task -** 
+>>> Designing UI
+
+>>> Add all require buttons and Redirecting to next activity
+
 >>**Related/Depend/Blocked:** Depends on User Story 2
 
 >>**Test:** User should be able to see list of all Bread Recipes like bread machine recipes, pastries, crust, yeast bread, and quick bread and when user clicks to any button then should point to respective screen.
@@ -138,8 +145,10 @@
 
 >>**Description:** User should see Spinner, When user hits “One of Bread Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
->>**Task –**
- >>1. User should see the selected name in case there is nothing selected.
+>>**Task -** 
+>>> User should see the selected name in case there is nothing selected.
+
+>>> Add Collecting Data
 
  >>**Related/Depend/Blocked:** Depends on User Story 8
 
@@ -151,6 +160,11 @@
 >>**User Story:**  In this page user should see list of all Desserts by Recipe Type.
 
 >>**Description:** When user hits “Desserts” button then user should see lists of all Desserts by Recipe Types.
+
+>>**Task -** 
+>>> Designing UI
+
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 2
 
@@ -164,7 +178,9 @@
 >>**Description:** User should see Spinner, When user hits “One of Desserts” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
 >>**Task -** 
-                User should see the selected name in case there is nothing selected.
+>>> User should see the selected name in case there is nothing selected.
+
+>>> Add Collecting Data
 
  >>**Related/Depend/Blocked:** Depends on User Story 10
 
@@ -176,6 +192,11 @@
 >>**User Story:**  In this page user should see list of all Salad Recipes by Recipe Type.
 
 >>**Description:** When user hits “Salad Recipes” button then user should see lists of all Salad Recipes by Recipe Types.
+
+>>**Task -** 
+>>> Designing UI
+
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 2
 
@@ -189,7 +210,9 @@
 >>**Description:** User should see Spinner, When user hits “One of Salad Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
 >>**Task -** 
-User should see the selected name in case there is nothing selected.
+>>> User should see the selected name in case there is nothing selected.
+
+>>> Add Collecting Data.
 
 >>**Related/Depend/Blocked:** Depends on User Story 12
 
@@ -201,6 +224,11 @@ User should see the selected name in case there is nothing selected.
 >>**User Story:**  In this page user should see list of all lunch Recipes by Recipe Type.
 
 >>**Description:** When user hits “lunch Recipes” button then user should see lists of all lunch Recipes by Recipe Types.
+
+>>**Task -** 
+>>> Designing UI
+
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 3
 
@@ -214,8 +242,10 @@ User should see the selected name in case there is nothing selected.
 
 >>**Description:** User should see Spinner, When user hits “One of lunch Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
->>**Task - **
-User should see the selected name in case there is nothing selected.
+>>**Task -** 
+>>> User should see the selected name in case there is nothing selected.
+
+>>> Add Collecting Data
 
 >>**Related/Depend/Blocked:** Depends on User Story 14
 
@@ -227,6 +257,11 @@ User should see the selected name in case there is nothing selected.
 >>**User Story:**  In this page user should see list of all dinner Recipes by Recipe Type.
 
 >>**Description:** When user hits “dinner Recipes” button then user should see lists of all dinner Recipes by Recipe Types.
+
+>>**Task -** 
+>>> Designing UI
+
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 3
 
@@ -240,7 +275,9 @@ User should see the selected name in case there is nothing selected.
 >>**Description:** User should see Spinner, When user hits “One of dinner Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
 >>**Task -** 
-User should see the selected name in case there is nothing selected.
+>>> User should see the selected name in case there is nothing selected.
+
+>>> Add Collecting Data
 
 >>**Related/Depend/Blocked:** Depends on User Story 16
 
@@ -253,6 +290,11 @@ User should see the selected name in case there is nothing selected.
 
 >>**Description:** When user hits “meat Recipes” button then user should see lists of all dinner Recipes by Recipe Types.
 
+>>**Task -** 
+>>> Designing UI
+
+>>> Add all require buttons and Redirecting to next activity
+
 >>**Related/Depend/Blocked:** Depends on User Story 4
 
 >>**Test:**   User should be able to see list of all meat Recipes like beef, chicken, pork, and lamb  and when user clicks to any button then should point to respective screen.
@@ -264,9 +306,11 @@ User should see the selected name in case there is nothing selected.
 >>**Description:** User should see Spinner, When user hits “One of meat Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
 >>**Task -** 
-User should see the selected name in case there is nothing selected.
+>>> User should see the selected name in case there is nothing selected.
 
->>R**elated/Depend/Blocked:** Depends on User Story 18
+>>> Add Collecting Data
+
+>>**Related/Depend/Blocked:** Depends on User Story 18
 
 >>**Test:**   User should be able to see only one selected item of meat Recipes with details.
 
@@ -276,6 +320,11 @@ User should see the selected name in case there is nothing selected.
 >>**User Story: ** In this page user should see list of all fruits and vegetables by Recipe Type.
 
 >>**Description:** When user hits “fruits and vegetables” button then user should see lists of all dinner Recipes by Recipe Types.
+
+>>**Task -** 
+>>> Designing UI
+
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 4
 
@@ -289,7 +338,9 @@ User should see the selected name in case there is nothing selected.
 >>**Description:** User should see Spinner, When user hits “fruits and vegetables” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
 >>**Task -** 
-User should see the selected name in case there is nothing selected.
+>>> User should see the selected name in case there is nothing selected.
+
+>>> Add Collecting Data
 
 >>**Related/Depend/Blocked:** Depends on User Story 20
 
@@ -301,6 +352,11 @@ User should see the selected name in case there is nothing selected.
 >>**User Story:**  In this page user should see list of all BBQ and Grilling by Recipe Type.
 
 >>**Description:** When user hits “BBQ and Grilling” button then user should see lists of all BBQ and Grilling by Recipe Types.
+
+>>**Task -** 
+>>> Designing UI
+
+>>> Add all require buttons and Redirecting to next activity
 
 >>**Related/Depend/Blocked:** Depends on User Story 5
 
@@ -314,7 +370,9 @@ User should see the selected name in case there is nothing selected.
 >>**Description:** User should see Spinner, When user hits “BBQ and Grilling” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
 >>**Task -** 
-User should see the selected name in case there is nothing selected.
+>>> User should see the selected name in case there is nothing selected.
+
+>>> Add Collecting Data
 
 >>**Related/Depend/Blocked:** Depends on User Story 22
 
