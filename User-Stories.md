@@ -141,7 +141,7 @@
 
 >>**Estimate:** 2.5 Point
 
- ### User Story 12– Salad Recipes
+### User Story 12– Salad Recipes
 >>**User Story:**  In this page user should see list of all Salad Recipes by Recipe Type.
 
 >>**Description:** When user hits “Salad Recipes” button then user should see lists of all Salad Recipes by Recipe Types.
@@ -152,7 +152,7 @@
 
 >>**Estimate:** 2 Point
 
- ### User Story 13– Selected Salad Recipes
+### User Story 13– Selected Salad Recipes
 >>**User Story:**  In this page user should see only one selected Salad Recipes by Recipe Type.
 
 >>**Description:** User should see Spinner, When user hits “One of Salad Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
@@ -178,6 +178,7 @@ User should see the selected name in case there is nothing selected.
 >>**Estimate:** 2 Point
 
 ### User Story 15– Selected lunch Recipes
+
 >>**User Story:**  In this page user should see only one selected lunch Recipes by Recipe Type.
 
 >>**Description:** User should see Spinner, When user hits “One of lunch Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
