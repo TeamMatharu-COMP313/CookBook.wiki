@@ -27,7 +27,7 @@
 
 >>**Test:**  User should be able to see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. When  user clicks to any button then should point to respective screen.
 
->>**Estimate:** 1 Point
+>>**Estimate:** 1.5 Point
 
 ### User Story 2 –  Courses
 >>**User Story:**  In this page user should see list of all courses like Appetizers and Snacks, Drinks, Main Dishes etc.
