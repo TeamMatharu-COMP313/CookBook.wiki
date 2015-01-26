@@ -1,4 +1,4 @@
-# Team Matharu     
+    
 ### User Story pattern:
 ***
 >1.User Story - 
@@ -11,7 +11,7 @@
 ## App name - Cook-Book                                       
 ## 2015-01-25
 
-### 1.    User Story 1 – Main Page
+###  User Story 1 – Main Page
 >>**User Story:** User should be able to start app with Cookbook page.
 
 >>**Description:** In main page user should see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. User should also see a logo.  when user click any of the above then user should be pointed to the respective activity.
@@ -22,7 +22,7 @@
 
 >>**Estimate:** 1 Point
 
-### 2.    User Story 2 –  Courses
+### User Story 2 –  Courses
 >>**User Story:**  In this page user should see list of all courses like Appetizers and Snacks, Drinks, Main Dishes etc.
 
 >>**Description:** When user hits “Courses” button then user should see lists of all courses.
@@ -33,7 +33,7 @@
 
 >>**Estimate:** 1 Point
 
-### 3.    User Story 3–  Meals
+### User Story 3–  Meals
 >>**User Story:**  In this page user should see list of all meals like breakfast, lunch and dinner recipes.
 
 >>**Description:** When user hits “Meals” button then user should see lists of all meals.
@@ -44,7 +44,7 @@
 
 >>**Estimate:** 1 Point
 
-### 4.    User Story 4– Main Ingredients
+### User Story 4– Main Ingredients
 >>**User Story:**  In this page user should see list of all Main Ingredients like pasta, meat, fruits and vegetables, seafood recipes.
 
 >>**Description:** When user hits “Main Ingredients” button then user should see lists of all content in “Main Ingredients”.
@@ -55,7 +55,7 @@
 
 >>**Estimate:** 1 Point
  
-### 5.    User Story 5– Occasions and Cooking Styles
+### User Story 5– Occasions and Cooking Styles
 >>**User Story:**  In this page user should see list of all Occasions and Cooking Styles like BBQ, healthy recipes.
 
 >>**Description:** When user hits “Occasions and Cooking Styles” button then user should see lists of all Occasions and Cooking Styles.
@@ -66,7 +66,7 @@
 
 >>**Estimate:** 1 Point
  
-### 6.    User Story 6– Appetizers and Snacks
+### User Story 6– Appetizers and Snacks
 >>**User Story:**  In this page user should see list of all Appetizers and Snacks By Recipe Type.
 
 >>**Description:** When user hits “Appetizers and Snacks” button then user should see lists of all Appetizers and Snacks By Recipe Types.
@@ -77,7 +77,7 @@
 
 >>**Estimate:** 2 Point
 
-### 7.    User Story 7– Selected Appetizers and Snacks
+### User Story 7– Selected Appetizers and Snacks
 >>**User Story:**  In this page user should see only one selected Appetizers and Snacks By Recipe Type.
 
 >>**Description:** User should see Spinner, When user hits “One of Appetizers and Snacks” button then user should see pictures of that recipes, ingredients, directions, and videos.
@@ -91,26 +91,42 @@
 
 >>**Estimate:** 2.5 Point
  
-8.	User Story 8– Bread Recipes
-●	User Story:  In this page user should see list of all Bread Recipes by Recipe Type.
-Description: When user hits “Bread Recipes” button then user should see lists of all Bread Recipes by Recipe Types.
-Related/Depend/Blocked: Depends on User Story 2
-Test:   User should be able to see list of all Bread Recipes like bread machine recipes, pastries, crust, yeast bread, and quick bread and when user clicks to any button then should point to respective screen.
-Estimate: 2 Point
-   9.    User Story 9– Selected Bread Recipes
-●	User Story:  In this page user should see only one selected Bread Recipes by Recipe Type.
-Description: User should see Spinner, When user hits “One of Bread Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
-Task –
- 1. User should see the selected name in case there is nothing selected.
- Related/Depend/Blocked: Depends on User Story 8
-Test:   User should be able to see only one selected item of bread with details.
-Estimate: 2.5 Point
-10.	  User Story 10– Desserts
-●	User Story:  In this page user should see list of all Desserts by Recipe Type.
-Description: When user hits “Desserts” button then user should see lists of all Desserts by Recipe Types.
-Related/Depend/Blocked: Depends on User Story 2
-Test:   User should be able to see list of all Desserts like cookies, fruit desserts, frozen desserts, nut desserts and when user clicks to any button then should point to respective screen.
-Estimate: 2 Point
+### User Story 8– Bread Recipes
+>>**User Story:**  In this page user should see list of all Bread Recipes by Recipe Type.
+
+>>**Description:** When user hits “Bread Recipes” button then user should see lists of all Bread Recipes by Recipe Types.
+
+>>**Related/Depend/Blocked:** Depends on User Story 2
+
+>>**Test:** User should be able to see list of all Bread Recipes like bread machine recipes, pastries, crust, yeast bread, and quick bread and when user clicks to any button then should point to respective screen.
+
+>>**Estimate:** 2 Point
+
+###  User Story 9– Selected Bread Recipes
+>>**User Story:**  In this page user should see only one selected Bread Recipes by Recipe Type.
+
+>>**Description:** User should see Spinner, When user hits “One of Bread Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
+
+>>**Task –**
+ >>1. User should see the selected name in case there is nothing selected.
+
+ >>**Related/Depend/Blocked:** Depends on User Story 8
+
+>>**Test:**   User should be able to see only one selected item of bread with details.
+
+>>**Estimate:** 2.5 Point
+
+### User Story 10– Desserts
+>>**User Story:**  In this page user should see list of all Desserts by Recipe Type.
+
+>>**Description:** When user hits “Desserts” button then user should see lists of all Desserts by Recipe Types.
+
+>>**Related/Depend/Blocked:** Depends on User Story 2
+
+>>**Test:**   User should be able to see list of all Desserts like cookies, fruit desserts, frozen desserts, nut desserts and when user clicks to any button then should point to respective screen.
+
+>>**Estimate:** 2 Point
+
 11.    User Story 11– Selected Desserts
 ●	User Story:  In this page user should see only one selected Desserts by Recipe Type.
 Description: User should see Spinner, When user hits “One of Desserts” button then user should see pictures of that recipes, ingredients, directions, and videos.
