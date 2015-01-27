@@ -9,406 +9,226 @@
 >>e. Estimation -   
 
 ## App name - Cook-Book                                       
-## 2015-01-25
+## 2015-01-26
 
-###  User Story 1 – Main Page
+### User Story 1 – Main Page
+
 >>**User Story:** User should be able to start app with Cookbook page.
 
->>**Description:** In main page user should see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. User should also see a logo.  when user click any of the above then user should be pointed to the respective activity.
+>>**Description:** In main page user should see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. User should also see a logo. when user click any of the above then user should be pointed to the respective activity.
 
->>**Task -** 
->>> Designing UI
+>>**Task :-**
+>>> Designing UI- 0.5 Point
 
->>> Add 4 buttons and Redirecting to next activity
+>>> Add 4 buttons and Redirecting to next activity-1.0 Point
 
->>> Open a confirmation dialog(Are you sure you want  to quit app?) when user hits back button from main page.
+>>> Open a confirmation dialog(Are you sure you want to quit app?) when user hits back button from main page.-1.0 Point
 
 >>**Related/Depend/Blocked:** N/A
 
->>**Test:**  User should be able to see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. When  user clicks to any button then should point to respective screen.
+>>**Test:** User should be able to see 4 buttons like Courses, Meals, Main Ingredients and Occasions and Cooking Style. When user clicks to any button then should point to respective screen.
 
->>**Estimate:** 1.5 Point
+>>**Estimate:** 2.5 Point
 
-### User Story 2 –  Courses
->>**User Story:**  In this page user should see list of all courses like Appetizers and Snacks, Drinks, Main Dishes etc.
+### User Story 2 – Sub Meal Page
 
->>**Description:** When user hits “Courses” button then user should see lists of all courses.
+>>**User Story:** User should be able to see list of all sub meals under their main meals
 
->>**Task -** 
->>> Designing UI
+>>**Description:** Like Appetizers and Snacks in Courses, Breakfast and Brunch in Meals etc.
 
->>> Add all require buttons and Redirecting to next activity
+>>**Task :-**
 
->>**Related/Depend/Blocked:** Depends on User Story 1
+>>> Designing UI - 0.5 point
 
->>**Test:**   User should be able to see all buttons of Courses and when  user clicks to any button then should point to respective screen.
+>>>Course - User hits courses from main landing page then user should see a new activity with appropriate sub courses- 1.0 Point
 
->>**Estimate:** 2 Point
+>>>Meals- User hits meals from main landing page then user should see a new activity with appropriate sub meals- 1.0 Point
 
-### User Story 3–  Meals
->>**User Story:**  In this page user should see list of all meals like breakfast, lunch and dinner recipes.
+>>> Main Ingredients- User hits main ingredients button from main landing page then user should see a new activity with appropriate sub main ingredients- 1.0 Point
 
->>**Description:** When user hits “Meals” button then user should see lists of all meals.
+>>> Occasion and cooking styles- User hits occasion and cooking style button from main landing page then user should see a new activity with appropriate sub cooking style.- 1.0 Point
 
->>**Task -** 
->>> Designing UI
-
->>> Add all require buttons and Redirecting to next activity
+>>> Providing Data for the button text- 0.5 Point
 
 >>**Related/Depend/Blocked:** Depends on User Story 1
 
->>**Test:**   User should be able to see all buttons of Meals and when  user clicks to any button then should point to respective screen.
+>>**Test:** User should be able to see all buttons of Courses and when user clicks to any button then should point to respective screen.
 
->>**Estimate:** 1 Point
+>>**Estimate** - 5 points
 
-### User Story 4– Main Ingredients
->>**User Story:**  In this page user should see list of all Main Ingredients like pasta, meat, fruits and vegetables, seafood recipes.
+### User Story 3 – Sub meal Page
 
->>**Description:** When user hits “Main Ingredients” button then user should see lists of all content in “Main Ingredients”.
+>>**User Story:** User should be able to select sub-recipes under sub menu.
 
->>**Task -** 
->>> Designing UI
+>>**Description:** When user hits “Appetizers and Snacks” button then user should see lists of all Appetizers and Snacks By Recipe.
 
+>>**Task :-**
 
->>> Add all require buttons and Redirecting to next activity
+>>> Designing UI- 0.5 Point
 
->>**Related/Depend/Blocked:** Depends on User Story 1
+>>> (From Courses sub menu) - User hits sub meal from main sub meal page then user should able to see sub recipes populated in a new activity with appropriate sub recipes-1.5 Point
 
->>**Test:**   User should be able to see all buttons of Main Ingredients and when  user clicks to any button then should point to respective screen.
+>>> (From Meals sub menu) - User hits sub meal from main sub meal page then user should able to see sub meals populated in a new activity with appropriate sub meals-1.5Point
 
->>**Estimate:** 1 Point
- 
-### User Story 5– Occasions and Cooking Styles
->>**User Story:**  In this page user should see list of all Occasions and Cooking Styles like BBQ, healthy recipes.
+>>> (From Main Ingredients sub menu) - User hits sub meal from main sub meal page then user should able to see sub meals populated in a new activity with appropriate sub main ingredients-1.5Point
 
->>**Description:** When user hits “Occasions and Cooking Styles” button then user should see lists of all Occasions and Cooking Styles.
+>>> (From Occasion and cooking style sub menu) - User hits sub meal from main sub meal page then user should able to see sub meals populated in a new activity with appropriate sub occasion and cooking style-1.5Point
 
->>**Task -** 
->>> Designing UI
-
->>> Add all require buttons and Redirecting to next activity
-
->>**Related/Depend/Blocked:** Depends on User Story 1
-
->>**Test:**   User should be able to see all buttons of Occasions and Cooking Styles and when user clicks to any button then should point to respective screen.
-
->>**Estimate:** 1 Point
- 
-### User Story 6– Appetizers and Snacks
->>**User Story:**  In this page user should see list of all Appetizers and Snacks By Recipe Type.
-
->>**Description:** When user hits “Appetizers and Snacks” button then user should see lists of all Appetizers and Snacks By Recipe Types.
-
->>**Task -** 
->>> Designing UI
-
->>> Add all require buttons and Redirecting to next activity
+>>> Providing Data for the button text- 0.5 Point
 
 >>**Related/Depend/Blocked:** Depends on User Story 2
 
->>**Test:**   User should be able to see list of all Snacks like crackers, pasta, pastry, dips, and snacks for kids and when user clicks to any button then should point to respective screen.
+>>**Test:** User should be able to see list of all Snacks like crackers, pasta, pastry, dips, and snacks for kids and when user clicks to any button then should point to respective screen.
 
->>**Estimate:** 2 Point
+>>**Estimate** - 7 points
 
-### User Story 7– Selected Appetizers and Snacks
->>**User Story:**  In this page user should see only one selected Appetizers and Snacks By Recipe Type.
+### User Story 4– Recipe Page(Spinner)
+
+>>**User Story:** User should be able to select the sub-menu and should be opened with main recipe page with spinner.
 
 >>**Description:** User should see Spinner, When user hits “One of Appetizers and Snacks” button then user should see pictures of that recipes, ingredients, directions, and videos.
 
->>**Task -** 
->>> User should see the selected name in case there is nothing selected.
+>>**Task :-**
+>>> Creating UI -  1 point
 
->>> Add Collecting Data
+>>> User should be able to see the spinner with recipes name - 1.5 points
 
->>>Add Courses button and redirecting to app courses page
+>>>**Note :** User should see the selected name in case there is nothing selected.
 
->>**Related/Depend/Blocked:** Depends on User Story 6
+>>> Providing Data for the button text- 0.5 Point
 
->>**Test:**   User should be able to see only one selected item of snacks with details.
+>>> User hits recipe from spinner then user should see a new activity with appropriate recipe- 1.0 Point
 
->>**Estimate:** 2.5 Point
+>>> Add Courses button and redirecting to app courses page
+
+>>**Related/Depend/Blocked:** Depends on User Story 3
+
+>>**Test:** User should be able to see only one selected item of snacks with details.
+
+>>**Estimate:** 4 Point
+
+### User Story 5– Recipes Details for Courses menu
+
+>>**User Story:** User should be able to see the swipe tab for all recipes of Courses
+
+>>**Description:** When user hits recipe from spinner then user should see a swipe tab which will show the details for introduction of recipe, ingredients, directions, and videos.
  
-### User Story 8– Bread Recipes
->>**User Story:**  In this page user should see list of all Bread Recipes by Recipe Type.
+>>**Task :-**
 
->>**Description:** When user hits “Bread Recipes” button then user should see lists of all Bread Recipes by Recipe Types.
+>>> Designing UI- 1.0 Point
 
->>**Task -** 
->>> Designing UI
+>>> Providing Data for the button text- 1.0 Point
 
->>> Add all require buttons and Redirecting to next activity
+>>> User should be able to see recipe details for Appetizers and Snacks- 1.5 Point
 
->>**Related/Depend/Blocked:** Depends on User Story 2
+>>> User should be able to see recipe details for Bread Recipes- 1.5 Point
 
->>**Test:** User should be able to see list of all Bread Recipes like bread machine recipes, pastries, crust, yeast bread, and quick bread and when user clicks to any button then should point to respective screen.
+>>> User should be able to see recipe details for Desserts- 1.5 Point
 
->>**Estimate:** 2 Point
+>>> User should be able to see recipe details for Drinks- 1.5 Point
 
-###  User Story 9– Selected Bread Recipes
->>**User Story:**  In this page user should see only one selected Bread Recipes by Recipe Type.
+>>> User should be able to see recipe details for Main Dishes- 1.5 Point
 
->>**Description:** User should see Spinner, When user hits “One of Bread Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
+>>> User should be able to see recipe details for Salad Recipes- 1.5 Point
 
->>**Task -** 
->>> User should see the selected name in case there is nothing selected.
+>>> User should be able to see recipe details for Side Dishes- 1.5 Point
 
->>> Add Collecting Data
+>>> User should be able to see recipe details for Soups, Stews and Chili- 1.5 Point
 
->>>Add Courses button and redirecting to app courses page
-
- >>**Related/Depend/Blocked:** Depends on User Story 8
-
->>**Test:**   User should be able to see only one selected item of bread with details.
-
->>**Estimate:** 2.5 Point
-
-### User Story 10– Desserts
->>**User Story:**  In this page user should see list of all Desserts by Recipe Type.
-
->>**Description:** When user hits “Desserts” button then user should see lists of all Desserts by Recipe Types.
-
->>**Task -** 
->>> Designing UI
-
->>> Add all require buttons and Redirecting to next activity
+>>> Sync Data with Cloud server and provide URLs - 1.5 Point
 
 >>**Related/Depend/Blocked:** Depends on User Story 2
 
->>**Test:**   User should be able to see list of all Desserts like cookies, fruit desserts, frozen desserts, nut desserts and when user clicks to any button then should point to respective screen.
+>>**Test:** User should be able to see swipe tab for all the recipes of course menu and  when user clicks to any button then should point to respective screen.
 
->>**Estimate:** 2 Point
+>>**Estimate:** 15.5 Point
 
-###  User Story 11– Selected Desserts
->>**User Story:**  In this page user should see only one selected Desserts by Recipe Type.
+### User Story 6– Recipes Details for Meals menu
 
->>**Description:** User should see Spinner, When user hits “One of Desserts” button then user should see pictures of that recipes, ingredients, directions, and videos.
+>>**User Story:** User should be able to see the swipe tab for all recipes of Meals menu
 
->>**Task -** 
->>> User should see the selected name in case there is nothing selected.
+>>**Description:** When user hits recipe from spinner then user should see a swipe tab which will show the details for introduction of recipe, ingredients, directions, and videos. 
 
->>> Add Collecting Data
+>>**Task :-**
 
->>>Add Courses button and redirecting to app courses page
+>>> Designing UI- 1.0 Point
 
- >>**Related/Depend/Blocked:** Depends on User Story 10
+>>> Providing Data for the button text- 1.0 Point
 
->>**Test:**   User should be able to see only one selected item of Desserts with details.
+>>> User should be able to see recipe details for Breakfast and Brunch - 1.5 point
 
->>**Estimate:** 2.5 Point
+>>> User should be able to see recipe details for Lunch Recipes- 1.5 Point
 
-### User Story 12– Salad Recipes
->>**User Story:**  In this page user should see list of all Salad Recipes by Recipe Type.
+>>> User should be able to see recipe details for Dinner Recipes- 1.5 Point
 
->>**Description:** When user hits “Salad Recipes” button then user should see lists of all Salad Recipes by Recipe Types.
-
->>**Task -** 
->>> Designing UI
-
->>> Add all require buttons and Redirecting to next activity
+>>> Sync Data with Cloud server and provide URLs - 1.5 Point
 
 >>**Related/Depend/Blocked:** Depends on User Story 2
 
->>**Test:**   User should be able to see list of all Salad Recipes like bean, beef, green, fruit and egg salad and when user clicks to any button then should point to respective screen.
+>>**Test:** User should be able to see swipe tab for all the recipes of Meals menu and  when user clicks to any button then should point to respective screen.
 
->>**Estimate:** 2 Point
+>>**Estimate:** 8.0 Points
 
-### User Story 13– Selected Salad Recipes
->>**User Story:**  In this page user should see only one selected Salad Recipes by Recipe Type.
+### User Story 7– Recipes Details for Main Ingredients menu
 
->>**Description:** User should see Spinner, When user hits “One of Salad Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
+>>**User Story:** User should be able to see the swipe tab for all recipes of Main Ingredients menu
 
->>**Task -** 
->>> User should see the selected name in case there is nothing selected.
+>>**Description:** When user hits recipe from spinner then user should see a swipe tab which will show the details for introduction of recipe, ingredients, directions, and videos. 
 
->>> Add Collecting Data.
+>>**Task :-**
 
->>>Add Courses button and redirecting to app courses page
+>>>Designing UI- 1.0 Point
 
->>**Related/Depend/Blocked:** Depends on User Story 12
+>>> Providing Data for the button text- 1.0 Point
 
->>**Test:**   User should be able to see only one selected item of Salad Recipes with details.
+>>> User should be able to see recipe details for Fruits and Vegetables - 1.5 point
 
->>**Estimate:** 2.5 Point
+>>> User should be able to see recipe details for Meat and Poultry- 1.5 Point
 
-###  User Story 14– Lunch Recipes
->>**User Story:**  In this page user should see list of all lunch Recipes by Recipe Type.
+>>> User should be able to see recipe details for Pasta and Noodles- 1.5 Point
 
->>**Description:** When user hits “lunch Recipes” button then user should see lists of all lunch Recipes by Recipe Types.
+>>> User should be able to see recipe details for Seafood Recipes- 1.5 Point
 
->>**Task -** 
->>> Designing UI
+>>> Sync Data with Cloud server and provide URLs - 1.5 Point
 
->>> Add all require buttons and Redirecting to next activity
+>>**Related/Depend/Blocked:** Depends on User Story 2
 
->>**Related/Depend/Blocked:** Depends on User Story 3
+>>**Test:** User should be able to see swipe tab for all the recipes of Main Ingredients menu and  when user clicks to any button then should point to respective screen.
 
->>**Test:**   User should be able to see list of all lunch Recipes like burger, burritos, pizza etc. And when user clicks to any button then should point to respective screen.
+>>**Estimate:** 9.5 Point
 
->>**Estimate:** 2 Point
+### User Story 8– Recipes Details for Occasions and Cooking Style menu
 
-### User Story 15– Selected lunch Recipes
+>>**User Story:** User should be able to see the swipe tab for all recipes of Occasions and cooking styles.
 
->>**User Story:**  In this page user should see only one selected lunch Recipes by Recipe Type.
+>>**Description:** When user hits recipe from spinner then user should see a swipe tab which will show the details for introduction of recipe, ingredients, directions, and videos. 
 
->>**Description:** User should see Spinner, When user hits “One of lunch Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
+>>**Task :-**
 
->>**Task -** 
->>> User should see the selected name in case there is nothing selected.
+>>> Designing UI- 1.0 Point
 
->>> Add Collecting Data
+>>> Providing Data for the button text- 1.0 Point
 
->>>Add meals button and redirecting  to app meals page
+>>> User should be able to see recipe details for BBQ & Grilling - 1.5 point
 
->>**Related/Depend/Blocked:** Depends on User Story 14
+>>> User should be able to see recipe details for Everyday Cooking- 1.5 Point
 
->>**Test:**   User should be able to see only one selected item of lunch Recipes with details.
+>>> User should be able to see recipe details for Healthy Recipes- 1.5 Point
 
->>**Estimate:** 2.5 Point
+>>> User should be able to see recipe details for Holidays and Events- 1.5 Point
 
-### User Story 16– Dinner Recipes
->>**User Story:**  In this page user should see list of all dinner Recipes by Recipe Type.
+>>> User should be able to see recipe details for Ingredients- 1.5 Point
 
->>**Description:** When user hits “dinner Recipes” button then user should see lists of all dinner Recipes by Recipe Types.
+>>> User should be able to see recipe details for U.S. Recipes- 1.5 Point
 
->>**Task -** 
->>> Designing UI
+>>> User should be able to see recipe details for World Cuisine- 1.5 Point
 
->>> Add all require buttons and Redirecting to next activity
+>>> Sync Data with Cloud server and provide URLs - 1.5 Point
 
->>**Related/Depend/Blocked:** Depends on User Story 3
+>>**Related/Depend/Blocked:** Depends on User Story 2
 
->>**Test:**   User should be able to see list of all dinner Recipes like quick dinner, all healthy dishes, and all main dishes and when user clicks to any button then should point to respective screen.
+>>**Test:** User should be able to see swipe tab for all the recipes of Occasion and cooking style menu and when user clicks to any button then should point to respective screen.
 
->>**Estimate:** 2 Point
+>>**Estimate:** 14 Point
 
-###  User Story 17– Selected Dinner Recipes
->>**User Story:**  In this page user should see only one selected dinner Recipes by Recipe Type.
-
->>**Description:** User should see Spinner, When user hits “One of dinner Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
-
->>**Task -** 
->>> User should see the selected name in case there is nothing selected.
-
->>> Add Collecting Data
-
->>>Add meals button and redirecting  to app meals page
-
->>**Related/Depend/Blocked:** Depends on User Story 16
-
->>**Test:**   User should be able to see only one selected item of dinner Recipes with details.
-
->>**Estimate:** 2.5 Point
-
-###  User Story 18– Meat Recipes
->>**User Story:**  In this page user should see list of all meat Recipes by Recipe Type.
-
->>**Description:** When user hits “meat Recipes” button then user should see lists of all dinner Recipes by Recipe Types.
-
->>**Task -** 
->>> Designing UI
-
->>> Add all require buttons and Redirecting to next activity
-
->>**Related/Depend/Blocked:** Depends on User Story 4
-
->>**Test:**   User should be able to see list of all meat Recipes like beef, chicken, pork, and lamb  and when user clicks to any button then should point to respective screen.
-
->>**Estimate:** 2 Point
-###  User Story 19– Selected Meat Recipes
->>**User Story:**  In this page user should see only one selected meat Recipes by Recipe Type.
-
->>**Description:** User should see Spinner, When user hits “One of meat Recipes” button then user should see pictures of that recipes, ingredients, directions, and videos.
-
->>**Task -** 
->>> User should see the selected name in case there is nothing selected.
-
->>> Add Collecting Data
-
->>> Add Main Ingredients button and redirecting  to app Main Ingredients page
-
->>**Related/Depend/Blocked:** Depends on User Story 18
-
->>**Test:**   User should be able to see only one selected item of meat Recipes with details.
-
->>**Estimate:** 2.5 Point
-
-###  User Story 20– Fruits and Vegetables
->>**User Story: ** In this page user should see list of all fruits and vegetables by Recipe Type.
-
->>**Description:** When user hits “fruits and vegetables” button then user should see lists of all dinner Recipes by Recipe Types.
-
->>**Task -** 
->>> Designing UI
-
->>> Add all require buttons and Redirecting to next activity
-
->>**Related/Depend/Blocked:** Depends on User Story 4
-
->>**Test: **  User should be able to see list of all fruits and vegetables like all fruits and vegetables and when user clicks to any button then should point to respective screen.
-
->>**Estimate:** 2 Point
-
-### User Story 21– Selected Fruits and Vegetables
->>**User Story:**  In this page user should see only one selected fruits and vegetables by Recipe Type.
-
->>**Description:** User should see Spinner, When user hits “fruits and vegetables” button then user should see pictures of that recipes, ingredients, directions, and videos.
-
->>**Task -** 
->>> User should see the selected name in case there is nothing selected.
-
->>> Add Collecting Data
-
->>> Add Main Ingredients button and redirecting  to app Main Ingredients page
-
->>**Related/Depend/Blocked:** Depends on User Story 20
-
->>**Test:**   User should be able to see only one selected item of fruits and vegetables with details.
-
->>**Estimate:** 2.5 Point
-
-### User Story 22– BBQ and Grilling
->>**User Story:**  In this page user should see list of all BBQ and Grilling by Recipe Type.
-
->>**Description:** When user hits “BBQ and Grilling” button then user should see lists of all BBQ and Grilling by Recipe Types.
-
->>**Task -** 
->>> Designing UI
-
->>> Add all require buttons and Redirecting to next activity
-
->>**Related/Depend/Blocked:** Depends on User Story 5
-
->>**Test:**   User should be able to see list of all BBQ and Grilling and when user clicks to any button then should point to respective screen.
-
->>**Estimate:** 2 Point
-
-###  User Story 23– Selected BBQ and Grilling
->>**User Story:**  In this page user should see only one selected BBQ and Grilling by Recipe Type.
-
->>**Description:** User should see Spinner, When user hits “BBQ and Grilling” button then user should see pictures of that recipes, ingredients, directions, and videos.
-
->>**Task -** 
->>> User should see the selected name in case there is nothing selected.
-
->>> Add Collecting Data
-
->>> Add home button and redirecting  to app home page
-
->>**Related/Depend/Blocked:** Depends on User Story 22
-
->>**Test:**   User should be able to see only one selected item of fruits BBQ and Grilling with details.
-
->>**Estimate:** 2.5 Point
-
-
-### User Story 24 - Collecting Data 
->>**User Story:** Collecting data for cook-book app.
-
->>**Description:** Using internet find all required data that helps this cook-book app.
-
->>**Task** – Need all Data for app that required.
-
->>**Related/Depend/Blocked:** N/A
-
->>**Estimate:** 2 Points
 
