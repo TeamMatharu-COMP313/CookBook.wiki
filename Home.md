@@ -2,7 +2,7 @@
 
 
 ##Team List
-We are team of 5 people.
+We are team of 6 people.
 > 1. [Jagdeep Matharu](https://github.com/JMatharu)
 > 2. [Hiren Patel](https://github.com/patelh18)
 > 3. [Kartik Reddy](https://github.com/tkartikreddy)
